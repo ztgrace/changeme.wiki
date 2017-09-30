@@ -33,3 +33,11 @@ changeme has the ability to forward it's http traffic through a proxy by specify
 `./changeme.py --proxy http://192.168.59.3:8080 -v 192.168.59.3`
 
 ![Scan Through Proxy](images/proxy.gif)
+
+## Multiple protocols
+
+By default changeme only scans the http protocol. You can override this by using the --protocol option which takes in a comma separated list.
+
+`./changeme.py -v --protocols ssh,ssh_key 192.168.1.47`
+
+![Scan Multiple Protocols](images/multi-proto.gif)
