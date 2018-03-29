@@ -5,11 +5,10 @@ Contributions are welcome and encouraged! But there's a few things you should kn
 changeme makes heavy use of unit testing. The testing ensures that modifications to the codebase doesn't break expected behavior. All pull requests are run against the unit tests and only those that pass can be merged.
 
 ### Adding New Credentials
-New credentials must pass schema validation. If you created the credential file using `mkcred.py`, then your file should be valid. If you modified it by hand, you can run `./schema.py creds/new_cred_file.yml` to valdiate it.
+New credentials must pass schema validation. If you created the credential file using `./changeme.py --mkcred`, then your file should be valid. If you modified it by hand, you can run `./changeme.py --validate` to validate it.
 
 ### Adding New Code
 If you're implementing new code, you must have corresponding unit tests that exercise the code. I'd recommend adding the script command from the `.travis.yml` file to your `.git/hooks/pre-commit` to help you out.
-
 
 ## Versioning
 
